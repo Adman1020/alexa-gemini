@@ -77,7 +77,10 @@ Leave this browser tab open. You'll come back to it in step 4.
 
    [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAdman1020%2Falexa-gemini&project-name=alexa-gemini&repository-name=alexa-gemini&env=GEMINI_API_KEY,ALEXA_SKILL_ID&envDescription=Your%20Gemini%20API%20key%20(step%201)%20and%20Alexa%20skill%20ID%20(step%202)&envLink=https%3A%2F%2Fgithub.com%2FAdman1020%2Falexa-gemini%23step-3-put-the-skill-online-with-vercel-5-minutes)
 
-6. Vercel asks where to create a copy of the code. Keep the suggested name and click **Create**. (If it asks you to sign in, choose **Continue with GitHub**.)
+6. Vercel asks where to create your own copy of the code.
+   - **Git Scope:** the first time, this box is empty. Click it and choose **Add GitHub Scope**. GitHub asks you to install **Vercel**. Choose your own account, select **All repositories**, and click **Install**. Vercel needs this to create the new repository for you, and you can narrow it later in GitHub's settings. You'll be sent back, so now pick your GitHub username in the box.
+   - **Private Repository Name:** keep `alexa-gemini` and leave it private.
+   - Click **Create**. If it asks you to sign in, choose **Continue with GitHub**.
 7. Vercel asks for two values:
    - `GEMINI_API_KEY`: paste your key from step 1.
    - `ALEXA_SKILL_ID`: paste your Skill ID from step 2.
