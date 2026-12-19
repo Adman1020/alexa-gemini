@@ -21,7 +21,7 @@ You need four free accounts. You can create the last three as you go.
 | **Amazon**: the account your Echo uses | to create your private Alexa skill | No |
 | **Google** | to get a free Gemini API key | No |
 | **GitHub** ([sign up](https://github.com/signup)) | Vercel uses it to sign in and keeps a copy of this code there | No |
-| **Vercel** (sign in with GitHub) | free hosting for the skill | No |
+| **Vercel** (sign up with GitHub, at the start of step 3) | free hosting for the skill | No |
 
 ---
 
@@ -62,32 +62,40 @@ Leave this browser tab open. You'll come back to it in step 4.
 
 ---
 
-## Step 3: Put the skill online with Vercel (3 minutes)
+## Step 3: Put the skill online with Vercel (5 minutes)
 
-1. Click this button:
+**First, create your free Vercel account.** If you click the deploy button before you have an account, Vercel signs you up and then drops you on its home page instead of carrying on. Signing up first avoids that.
 
-   [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAdman1020%2Falexa-gemini&project-name=alexa-gemini&repository-name=alexa-gemini&env=GEMINI_API_KEY,ALEXA_SKILL_ID&envDescription=Your%20Gemini%20API%20key%20(step%201)%20and%20Alexa%20skill%20ID%20(step%202)&envLink=https%3A%2F%2Fgithub.com%2FAdman1020%2Falexa-gemini%23step-3-put-the-skill-online-with-vercel-3-minutes)
+1. Open **[vercel.com/signup](https://vercel.com/signup)** in a new tab, so this guide stays open.
+2. Choose **Hobby** (the free plan) and type your name.
+3. Click **Continue with GitHub** and allow access. If you don't have a GitHub account yet, you can create one there.
+4. When you reach the Vercel dashboard, you're signed in. Close that tab and come back to this guide. You don't need to click anything else in Vercel.
 
-2. Sign in with **GitHub**. If you're new to Vercel, choose the free **Hobby** plan.
-3. Vercel asks where to create a copy of the code. Keep the suggested name and click **Create**.
-4. Vercel asks for two values:
+**Now deploy the skill:**
+
+5. Click this button:
+
+   [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAdman1020%2Falexa-gemini&project-name=alexa-gemini&repository-name=alexa-gemini&env=GEMINI_API_KEY,ALEXA_SKILL_ID&envDescription=Your%20Gemini%20API%20key%20(step%201)%20and%20Alexa%20skill%20ID%20(step%202)&envLink=https%3A%2F%2Fgithub.com%2FAdman1020%2Falexa-gemini%23step-3-put-the-skill-online-with-vercel-5-minutes)
+
+6. Vercel asks where to create a copy of the code. Keep the suggested name and click **Create**. (If it asks you to sign in, choose **Continue with GitHub**.)
+7. Vercel asks for two values:
    - `GEMINI_API_KEY`: paste your key from step 1.
    - `ALEXA_SKILL_ID`: paste your Skill ID from step 2.
-5. Click **Deploy** and wait about a minute for the confetti 🎉.
-6. Click **Continue to Dashboard**. Under **Domains**, find your web address. It looks like `alexa-gemini-abc.vercel.app`.
+8. Click **Deploy** and wait about a minute for the confetti 🎉.
+9. Click **Continue to Dashboard**. Under **Domains**, find your web address. It looks like `alexa-gemini-abc.vercel.app`.
 
    > ⚠️ Use the address shown under **Domains**, which is the short one. Vercel locks the long addresses with random letters in them, and Alexa can't use those.
 
-7. **Check it works.** Open your address with `/api/alexa` added to the end, for example:
-   `https://alexa-gemini-abc.vercel.app/api/alexa`
+10. **Check it works.** Open your address with `/api/alexa` added to the end, for example:
+    `https://alexa-gemini-abc.vercel.app/api/alexa`
 
-   You should see:
-   ```
-   alexa-gemini is running.
-   GEMINI_API_KEY: set
-   ALEXA_SKILL_ID: set
-   ```
-   If either line says **MISSING**, see [Changing a setting](#changing-a-setting).
+    You should see:
+    ```
+    alexa-gemini is running.
+    GEMINI_API_KEY: set
+    ALEXA_SKILL_ID: set
+    ```
+    If either line says **MISSING**, see [Changing a setting](#changing-a-setting).
 
 ---
 
