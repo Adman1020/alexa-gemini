@@ -18,4 +18,4 @@ Public, beginner-friendly Alexa skill: "Alexa, ask Gemini ...". Free Gemini API 
 - Plain JavaScript ES modules, no build step, so users never need a toolchain.
 - Alexa-hosted skills can't be created since 2026-12-08, hence Vercel.
 - Never log request bodies or API keys.
-- Not verified end to end at creation: no real Vercel deploy or Echo test had been run.
+- Verified end to end (2026-12-19): the README was followed from scratch on a phone, deployed via the Vercel button, and works on a real Echo.
