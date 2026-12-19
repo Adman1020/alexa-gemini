@@ -118,10 +118,10 @@ Leave this browser tab open. You'll come back to it in step 4.
 
 1. Click the **Test** tab at the top of the developer console.
 2. Change **"Skill testing is enabled in"** from *Off* to **Development**.
-3. In the box on the left, type: `ask gemini why is the sky blue` and press Enter.
+3. In the box on the left, type: `ask gemini to explain quantum computing like I'm 10` and press Enter. Plain Alexa can't answer this one, so you'll know it's Gemini answering.
    Gemini should answer. 🎉
 4. Now talk to your Echo:
-   - **"Alexa, ask Gemini why the sky is blue."**
+   - **"Alexa, ask Gemini to explain quantum computing like I'm 10."**
    - **"Alexa, ask Gemini what is a good name for a goldfish."**
    - **"Alexa, open Gemini"**, then ask questions one after another. Say **"stop"** when you're done.
 
