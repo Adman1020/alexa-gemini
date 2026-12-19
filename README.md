@@ -85,7 +85,7 @@ Leave this browser tab open. You'll come back to it in step 4.
    - `GEMINI_API_KEY`: paste your key from step 1.
    - `ALEXA_SKILL_ID`: paste your Skill ID from step 2.
 8. Click **Deploy** and wait about a minute for the confetti 🎉.
-9. Click **Continue to Dashboard**. Under **Domains**, find your web address. It looks like `alexa-gemini-abc.vercel.app`.
+9. Click **Continue to Project**. Under **Domains**, find your web address. It looks like `alexa-gemini-abc.vercel.app`.
 
    > ⚠️ Use the address shown under **Domains**, which is the short one. Vercel locks the long addresses with random letters in them, and Alexa can't use those.
 
